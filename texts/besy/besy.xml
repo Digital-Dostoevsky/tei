@@ -5728,9 +5728,11 @@
          </person>
          <person xml:id="mcvk" sex="male">
             <persName>Молодой человек</persName>
+           <persName xml:lang="en">Young Man</persName>
          </person>
          <person xml:id="fairy">
             <persName>Фея</persName>
+           <persName xml:lang="en">Fairy</persName>
          </person>
          <person xml:id="vps" sex="female">
             <persName>Варвара Петровна Ставрогина</persName>
@@ -5749,149 +5751,193 @@
          </person>
          <person xml:id="fwif" sex="female">
             <persName>Первая жена Степана Трофимовича</persName>
+           <persName xml:lang="en">Stepan Trofimovich's first wife</persName>
          </person>
          <person xml:id="psv" sex="male">
             <persName>Петр Степанович Верховенский</persName>
-           <persName xml:lang="en">Pyotr Stepanovich Verkhovenskii</persName>
+           <persName xml:lang="en">Pëtr Stepanovich Verkhovenskii</persName>
            <persName xml:lang="en">Verkhovenskii</persName>
          </person>
          <person xml:id="alg" sex="male">
             <persName>Антон Лаврентьевич Г–в</persName>
+           <persName xml:lang="en">Anton Lavrent'evich G-v</persName>
          </person>
          <person xml:id="dbaron" sex="male">
             <persName>петербургский барон</persName>
+           <persName xml:lang="en">Petersburg baron</persName>
          </person>
          <person xml:id="zyth" sex="male">
             <persName>знаменитый юноша</persName>
+           <persName xml:lang="en">Famous youth</persName>
          </person>
          <person xml:id="nnd" sex="female">
             <persName>Надежда Николаевна Дундасова</persName>
+           <persName xml:lang="en">Nadezhda Nikolaevna Dundasova</persName>
          </person>
          <person xml:id="andrv" sex="male">
             <persName>Андреев</persName>
+           <persName xml:lang="en">Andreev</persName>
          </person>
          <person xml:id="iovch" sex="male">
             <persName>Иван Осипович</persName>
+           <persName xml:lang="en">Ivan Osipovich</persName>
          </person>
          <person xml:id="svl" sex="male">
             <persName>Сергей Васильевич Липутин</persName>
+           <persName xml:lang="en">Sergei Vasil'evich Liputin</persName>
          </person>
          <person xml:id="ipsh" sex="male">
             <persName>Иван Павлович Шатов</persName>
+           <persName xml:lang="en">Ivan Pavlovich Shatov</persName>
          </person>
          <person xml:id="pvlfv" sex="male">
             <persName>Павел Федоров</persName>
+           <persName xml:lang="en">Pavel Fëdorov</persName>
          </person>
          <person xml:id="dpsh" sex="female">
             <persName>Дарья Павловна Шатова</persName>
+           <persName xml:lang="en">Dar'ia Pavlovna Shatova</persName>
          </person>
          <person xml:id="vgsky" sex="male">
             <persName>Виргинский</persName>
+           <persName xml:lang="en">Virginskii</persName>
          </person>
          <person xml:id="apvi" sex="female">
             <persName>Арина Прохоровна Виргинская</persName>
+           <persName xml:lang="en">Arina Petrovna Virginskaia</persName>
          </person>
          <person xml:id="igtl" sex="male">
             <persName>Игнат Тимофеевич Лебядкин</persName>
+           <persName xml:lang="en">Ignat Timofeevich Lebiadkin</persName>
          </person>
          <person xml:id="mtl" sex="female">
             <persName>Марья Тимофеевна Лебядкина</persName>
+           <persName xml:lang="en">Mar'ia Timofeevna Lebiadkina</persName>
          </person>
          <person xml:id="lmshn" sex="male">
             <persName>Лямшин</persName>
+           <persName xml:lang="en">Liamshin</persName>
          </person>
          <person xml:id="nstsia" sex="female">
             <persName>Настасья</persName>
+           <persName xml:lang="en">Nastas'ia</persName>
          </person>
          <person xml:id="vanka">
             <persName>Ванька</persName>
+           <persName xml:lang="en">Van'ka</persName>
          </person>
          <person xml:id="ppg" sex="male">
             <persName>Павел Павлович Гаганов</persName>
+           <persName xml:lang="en">Pavel Pavlovich Gaganov</persName>
          </person>
          <person xml:id="apg" sex="male">
             <persName>Артемий Павлович Гаганов</persName>
+           <persName xml:lang="en">Artemii Pavlovich Gaganov</persName>
          </person>
          <person xml:id="mlptn" sex="female">
             <persName>жена Липутина</persName>
+           <persName xml:lang="en">Liputin's wife</persName>
          </person>
          <person xml:id="agafya" sex="female">
             <persName>Агафья, работница Липутина</persName>
+           <persName xml:lang="en">Agaf'ia (Liputin's maid)</persName>
          </person>
          <person xml:id="alkt" sex="male">
             <persName>Алексей Телятников</persName>
+           <persName xml:lang="en">Aleksei Teliatnikov</persName>
          </person>
          <person xml:id="pid" sex="female">
             <persName>Прасковья Ивановна Дроздова</persName>
+           <persName xml:lang="en">Praskov'ia Ivanovna Drozdova</persName>
          </person>
          <person xml:id="lnt" sex="female">
             <persName>Лизавета Николаевна Тушина</persName>
+           <persName xml:lang="en">Lizaveta Nikolaevna Tushina</persName>
          </person>
          <person xml:id="iid" sex="male">
             <persName>Иван Иванович Дроздов</persName>
+           <persName xml:lang="en">Ivan Ivanovich Drozdov</persName>
          </person>
          <person xml:id="aavl" sex="male">
             <persName>Андрей Антонович фон Лембке</persName>
+           <persName xml:lang="en">Andrei Antonovich von Lembke</persName>
          </person>
          <person xml:id="ymvl" sex="female">
             <persName>Юлия Михайловна фон Лембке</persName>
+           <persName xml:lang="en">Yuliia Mikhailovna von Lembke</persName>
          </person>
          <personGrp xml:id="dro">
             <persName>Дроздовы</persName>
+           <persName xml:lang="en">Drozdovs</persName>
          </personGrp>
          <personGrp xml:id="lbkny">
             <persName>Лебядкины</persName>
+           <persName xml:lang="en">Lebiadkins</persName>
          </personGrp>
          <person xml:id="sek" sex="male">
             <persName>Семен Егорович Кармазинов</persName>
+           <persName xml:lang="en">Semën Egorovich Karmazinov</persName>
          </person>
          <personGrp xml:id="kmzny">
-            <persName>Карамзиновы</persName>
+            <persName>Кармазиновы</persName>
+           <persName xml:lang="en">Karmazinovs</persName>
          </personGrp>
          <personGrp xml:id="lmbky">
             <persName>Лембки</persName>
+           <persName xml:lang="en">Lembkes</persName>
          </personGrp>
          <personGrp xml:id="stvrgny">
             <persName>Ставрогины</persName>
+           <persName xml:lang="en">Stavrogins</persName>
          </personGrp>
          <personGrp xml:id="vrsky">
             <persName>Верховенские</persName>
+           <persName xml:lang="en">Verkhovenskiis</persName>
          </personGrp>
          <person xml:id="ank" sex="male">
             <persName>Алексей Нилыч Кириллов</persName>
+           <persName xml:lang="en">Aleksei Nilych Kirillov</persName>
          </person>
          <person xml:id="mnd" sex="male">
             <persName>Маврикий Николаевич Дроздов</persName>
+           <persName xml:lang="en">Mavrikii Nikolaevich Drozdov</persName>
          </person>
          <person xml:id="alfr" sex="female">
             <persName>Алена Фроловна</persName>
+           <persName xml:lang="en">Alëna Frolovna</persName>
          </person>
          <person xml:id="shgl" sex="male">
             <persName>Шигалев</persName>
+           <persName xml:lang="en">Shigalëv</persName>
          </person>
          <person xml:id="aleg" sex="male">
             <persName>Алексей Егорович</persName>
+           <persName xml:lang="en">Aleksei Egorovich</persName>
          </person>
          <personGrp xml:id="them">
-            <persName>unspecified 3rd person plural</persName>
+            <persName xml:lang="en">unspecified 3rd person plural</persName>
          </personGrp>
          <person xml:id="kubr" sex="male">
             <persName>Кубриков (советник)</persName>
+           <persName xml:lang="en">Kubrikov</persName>
          </person>
          <personGrp xml:id="bcom">
-            <persName>the ball committee</persName>
+            <persName xml:lang="en">the ball committee</persName>
          </personGrp>
          <person xml:id="prokh" sex="male">
             <persName>Прохорыч (главный клубный повар)</persName>
+           <persName xml:lang="en">Prokhorych the cook</persName>
          </person>
          <personGrp xml:id="snki">
             <persName>сановники</persName>
+           <persName xml:lang="en">officials</persName>
          </personGrp>
          <personGrp xml:id="dempublic">
             <persName>публика</persName>
+           <persName xml:lang="en">The public</persName>
          </personGrp>
          <personGrp xml:id="impw">
-            <persName>imagined pretentious writer</persName>
+            <persName xml:lang="en">imagined pretentious writer</persName>
          </personGrp>
          <person xml:id="mia" sex="male">
             <persName>"Я" из Merci Кармазинова</persName>
@@ -5901,167 +5947,213 @@
          </person>
          <person xml:id="alet" sex="male">
             <persName>Алексей Телятников</persName>
+           <persName xml:lang="en">Aleksei Teliatnikov</persName>
          </person>
          <person xml:id="semin" sex="male">
             <persName>семинарист (на заседании у Виргинского)</persName>
+           <persName xml:lang="en">Seminarian</persName>
          </person>
          <person xml:id="imchitsek">
             <persName>imagined читатель Кармазинова</persName>
+           <persName xml:lang="en">imagined reader of Karmazinov</persName>
          </person>
          <person xml:id="moluch" sex="male">
             <persName>очень молоденький учитель уездного училища, прекрасный молодой человек, тихий и благородный</persName>
+           <persName xml:lang="en">Young teacher</persName>
          </person>
          <person xml:id="predv" sex="female">
             <persName>предводительша (дворянства)</persName>
+           <persName xml:lang="en">Marshal of the nobility</persName>
          </person>
          <personGrp xml:id="dempublic3" sex="female">
             <persName>восторженные дамы</persName>
+           <persName xml:lang="en">Enthusiastic ladies</persName>
          </personGrp>
          <personGrp xml:id="dempublic2">
             <persName>голоса из первого ряда/благожелательная публика</persName>
+           <persName xml:lang="en">Voices from the front row</persName>
          </personGrp>
          <person xml:id="sekface" sex="male">
             <persName>лицо Кармазинова</persName>
+           <persName xml:lang="en">The face of Karmazinov</persName>
          </person>
          <person xml:id="dev1" sex="female">
             <persName>одна девица 1</persName>
+           <persName xml:lang="en">a girl</persName>
          </person>
          <person xml:id="pprof" sex="male">
             <persName>Приезжий профессор (третий чтец на балу)</persName>
+           <persName xml:lang="en">Visiting professor</persName>
          </person>
          <person xml:id="rodVgsky" sex="female">
             <persName>студентка (родственница Верховенского)</persName>
+           <persName xml:lang="en">Female student (relation of Verkhovenskii)</persName>
          </person>
          <person xml:id="khrch" sex="male">
             <persName>хромой учитель</persName>
+           <persName xml:lang="en">Teacher at the meeting</persName>
          </person>
          <person xml:id="fkat" sex="male">
             <persName>Федька Каторжный</persName>
+           <persName xml:lang="en">Fed'ka the convict</persName>
          </person>
          <personGrp xml:id="imthem">
-            <persName>Imagined “them”</persName>
+            <persName xml:lang="en">Imagined “them”</persName>
          </personGrp>
          <person xml:id="ikmon">
             <persName>монах(у блюда)(</persName>
+           <persName xml:lang="en">Monk at the icon</persName>
          </person>
          <person xml:id="dgolos">
             <persName>чей-то голос сзади у самых дверей</persName>
+           <persName xml:lang="en">Someone's voice</persName>
          </person>
          <person xml:id="dgeneral">
             <persName>важный старый генерал (который «отворил дверь общественному нетерпению» и рассказал о дуэли Гаганова/Ставрогина)</persName>
+           <persName xml:lang="en">Old general</persName>
          </person>
          <person xml:id="melkgosp">
             <persName>один из мелкотравчатых господ</persName>
          </person>
          <person xml:id="vdovastatsov">
-            <persName>вдова статского советника
-              </persName>
+            <persName>вдова статского советника</persName>
+           <persName xml:lang="en">widow of civil servant</persName>
          </person>
          <person xml:id="dudama">
             <persName>убогая дама</persName>
          </person>
          <person xml:id="tikh">
             <persName>Отец Тихон</persName>
+           <persName xml:lang="en">Father Tikhon</persName>
          </person>
          <person xml:id="dempublic4">
-            <persName>distressed female voice(один истерический женский крик)
-              </persName>
+            <persName xml:lang="en">distressed female voice</persName>
          </person>
          <person xml:id="demdoctor" sex="male">
             <persName>Доктор (на балу)</persName>
+           <persName xml:lang="en">Doctor at the ball</persName>
          </person>
          <person xml:id="officer">
             <persName>служавший офицер</persName>
+           <persName xml:lang="en">An officer</persName>
          </person>
          <person xml:id="fiv">
             <persName>Флибустеров</persName>
+           <persName xml:lang="en">Filibusterov</persName>
          </person>
          <person xml:id="bufslesar" sex="male">
             <persName>буфетный слесарь</persName>
+           <persName xml:lang="en">Mechanic from the ball</persName>
          </person>
          <person xml:id="demkvart" sex="male">
             <persName>Квартальный (Заречье, пожар)</persName>
+           <persName xml:lang="en">Quarterly</persName>
          </person>
          <person xml:id="khiv" sex="male">
             <persName>Христофор Иванович</persName>
+           <persName xml:lang="en">Khristofor Ivanovich</persName>
          </person>
          <personGrp xml:id="demlisteners">
-            <persName>слушатели или публика  у Гаганова в конце романа (после пожара)</persName>
+            <persName>слушатели или публика у Гаганова в конце романа (после пожара)</persName>
+           <persName xml:lang="en">Public at the end of the novel</persName>
          </personGrp>
          <personGrp xml:id="dnashi">
             <persName> «наши» (Липутин, Эркель, Шигалев, Виргинский, Лямшин, Толкаченко)</persName>
          </personGrp>
          <person xml:id="erk" sex="male">
             <persName>прапорщик Эркель</persName>
+           <persName xml:lang="en">Erkel'</persName>
          </person>
          <person xml:id="tlkch" sex="male">
             <persName>Толкаченко</persName>
+           <persName xml:lang="en">Tolkachenko</persName>
          </person>
          <person xml:id="fzav" sex="male">
             <persName>Фомка Завьялов</persName>
+           <persName xml:lang="en">Fomka Zav'ialov</persName>
          </person>
          <person xml:id="impsv" sex="male">
             <persName>imagined Петр Степанович Верховенский</persName>
+           <persName xml:lang="en">Imagined Pëtr Stepanovich Verkhovenskii</persName>
          </person>
          <person xml:id="flppv" sex="male">
             <persName>Филиппов</persName>
+           <persName xml:lang="en">Filippov</persName>
          </person>
          <person xml:id="mrsh" sex="female">
             <persName>Мария Шатова</persName>
+           <persName xml:lang="en">Maria Shatova</persName>
          </person>
          <person xml:id="demizv" sex="male">
             <persName>извозчик Марии Шатовой</persName>
+           <persName xml:lang="en">Maria Shatova's coachman</persName>
          </person>
          <person xml:id="countk" sex="male">
             <persName>граф К.</persName>
+           <persName xml:lang="en">Count K.</persName>
          </person>
          <person xml:id="sevast" sex="male">
             <persName>Севостьянов</persName>
+           <persName xml:lang="en">Sevost'ianov</persName>
          </person>
          <person xml:id="semyak">
             <persName>Семен Яковлевич</persName>
+           <persName xml:lang="en">Semën Iakovlevich</persName>
          </person>
          <person xml:id="imipsh" sex="male">
             <persName>imagined Иван Павлович Шатов</persName>
+           <persName xml:lang="en">imagined Ivan Pavlovich Shatov</persName>
          </person>
          <person xml:id="frenz" sex="male">
             <persName>доктор Френцель</persName>
+           <persName xml:lang="en">Doctor Frentsel'</persName>
          </person>
          <personGrp xml:id="shtvy">
             <persName>Шатовы</persName>
+           <persName xml:lang="en">Shatovs</persName>
          </personGrp>
          <person xml:id="blm" sex="male">
             <persName>Блюм</persName>
+           <persName xml:lang="en">Blium</persName>
          </person>
          <person xml:id="dmchvkzl" sex="male">
             <persName>молодой человек на вокзале (при отъезде Петра Верховенского)</persName>
+           <persName xml:lang="en">Young man at the station</persName>
          </person>
          <person xml:id="gmnzst" sex="male">
             <persName>гимназист</persName>
+           <persName xml:lang="en">Schoolboy</persName>
          </person>
          <person xml:id="dmajor" sex="male">
             <persName>майор</persName>
+           <persName xml:lang="en">The major</persName>
          </person>
          <person xml:id="dbaba" sex="female">
             <persName>баба в телеге</persName>
+           <persName xml:lang="en">Old woman in carriage</persName>
          </person>
          <person xml:id="dmzhk" sex="male">
             <persName>мужик в телеге</persName>
+           <persName xml:lang="en">Peasant in carriage</persName>
          </person>
          <person xml:id="dkhzizb" sex="female">
             <persName>хозяйка избы, где остановился Степан Трофимович</persName>
+           <persName xml:lang="en">Female peasant owner of hut 1</persName>
          </person>
          <person xml:id="dkngnsh" sex="female">
             <persName>книгоноша</persName>
+           <persName xml:lang="en">A bibleseller</persName>
          </person>
          <person xml:id="ansiv" sex="female">
             <persName>Анисим Иванович</persName>
+           <persName xml:lang="en">Anisim Ivanovich</persName>
          </person>
          <person xml:id="dirnabvo" sex="male">
             <persName>раздраженный, даже как бы наболевший голос</persName>
          </person>
          <person xml:id="dotvo" sex="male">
             <persName>другой голос</persName>
+           <persName xml:lang="en">Another voice</persName>
          </person>
          <person xml:id="ddrfoo" sex="male">
             <persName>дурак, должно быть пьяный</persName>
@@ -6095,81 +6187,104 @@
          </personGrp>
          <person xml:id="dmshchn" sex="female">
             <persName>мещанин в избе</persName>
+           <persName xml:lang="en">woman in hut</persName>
          </person>
          <person xml:id="dkhzizb2" sex="female">
             <persName>хозяйка избы 2, где остановились Степан Трофимович с Софьей Матвеевной</persName>
+           <persName xml:lang="en">Female peasant owner of hut 2</persName>
          </person>
          <person xml:id="dkhozizb2" sex="male">
             <persName>хозяин избы 2, где остановились Степан Трофимович с Софьей Матвеевной</persName>
+           <persName xml:lang="en">Male peasant owner of hut 2</persName>
          </person>
          <person xml:id="zlts" sex="male">
             <persName>доктор Зальцфиш</persName>
+           <persName xml:lang="en">Doctor Zal'tsfish</persName>
          </person>
          <person xml:id="dsvshch" sex="male">
             <persName>священник</persName>
+           <persName xml:lang="en">Priest</persName>
          </person>
          <person xml:id="dsdlk" sex="female">
             <persName>сиделка Марии Шатовой</persName>
+           <persName xml:lang="en">Maria Shatova's nurse</persName>
          </person>
          <person xml:id="fmshk" sex="male">
             <persName>Фомушка</persName>
+           <persName xml:lang="en">Fomushka</persName>
          </person>
          <person xml:id="dunspk">
-            <persName>unknown speaker</persName>
+            <persName xml:lang="en">unknown speaker</persName>
          </person>
          <person xml:id="vif" sex="male">
             <persName>Василий Иванович Флибустьеров</persName>
+           <persName xml:lang="en">Vasilii Ivanovich Filbusterov</persName>
          </person>
          <person xml:id="demkucher" sex="male">
             <persName>кучер</persName>
+           <persName xml:lang="en">coachman</persName>
          </person>
          <person xml:id="dgerdoc" sex="male">
             <persName>немец-доктор</persName>
+           <persName xml:lang="en">A German doctor</persName>
          </person>
          <person xml:id="gorndro" sex="female">
             <persName>горничная Дроздовых</persName>
+           <persName xml:lang="en">Drozdov maid</persName>
          </person>
          <person xml:id="servdro" sex="male">
             <persName>лакей Дроздовых</persName>
+           <persName xml:lang="en">Drozdov servant</persName>
          </person>
          <person xml:id="dmonk" sex="male">
             <persName>афонский монашек</persName>
+           <persName xml:lang="en">Athos monk</persName>
          </person>
          <person xml:id="matigum" sex="female">
             <persName>мать-игуменья</persName>
          </person>
          <person xml:id="mlizblazh" sex="female">
             <persName>мать Лизавета блаженная</persName>
+           <persName xml:lang="en">Mother of Lizaveta the Blessed</persName>
          </person>
          <person xml:id="dstaritsa" sex="female">
             <persName>старица</persName>
          </person>
          <person xml:id="agsh" sex="female">
             <persName>Агаша, горничная Варвары Тимофеевны</persName>
+           <persName xml:lang="en">Agasha, maid Varvara Timofeevna</persName>
          </person>
          <person xml:id="dmonakh" sex="male">
             <persName>толстый монах с чаем у Семена Яковлевича</persName>
+           <persName xml:lang="en">Fat monk at Semën Iakovlevich's</persName>
          </person>
          <person xml:id="dfundama" sex="female">
             <persName>веселая дама у Семена Яковлевича</persName>
+           <persName xml:lang="en">Cheerful lady at Semën Iakovlevich's</persName>
          </person>
          <person xml:id="dslugaprich" sex="male">
             <persName>слуга-причетник Семена Яковлевича </persName>
+           <persName xml:lang="en">Semën Iakovlevich's servant</persName>
          </person>
          <person xml:id="dpomeshch1" sex="male">
             <persName>помещик-драчун у Семена Яковлевича </persName>
+           <persName xml:lang="en">Landowner at Semën Iakovlevich's</persName>
          </person>
          <person xml:id="ililch" sex="male">
             <persName>Илья Ильич</persName>
+           <persName xml:lang="en">Il'ia Il'ich</persName>
          </person>
          <person xml:id="ivnalks" sex="male">
             <persName>Иван Александрович</persName>
+           <persName xml:lang="en">Ivan Aleksandrovich</persName>
          </person>
          <person xml:id="ptrmkhl" sex="male">
             <persName>Петр Михайлович</persName>
+           <persName xml:lang="en">Pëtr Mikhailovich</persName>
          </person>
          <person xml:id="lakei">
             <persName>Лакей</persName>
+           <persName xml:lang="en">A lackey</persName>
          </person>
       </listPerson>
       <listPerson type="fictionalnonDostoevsky">
