@@ -6021,6 +6021,7 @@
          </person>
          <person xml:id="dudama">
             <persName>убогая дама</persName>
+           <persName xml:lang="en">Impoverished woman</persName>
          </person>
          <person xml:id="tikh">
             <persName>Отец Тихон</persName>
@@ -6150,6 +6151,7 @@
          </person>
          <person xml:id="dirnabvo" sex="male">
             <persName>раздраженный, даже как бы наболевший голос</persName>
+           <persName xml:lang="en">An irritated voice</persName>
          </person>
          <person xml:id="dotvo" sex="male">
             <persName>другой голос</persName>
@@ -6157,33 +6159,42 @@
          </person>
          <person xml:id="ddrfoo" sex="male">
             <persName>дурак, должно быть пьяный</persName>
+           <persName xml:lang="en">A fool</persName>
          </person>
          <person xml:id="dbackso" sex="male">
             <persName>кто-то из задних рядов</persName>
+           <persName xml:lang="en">Someone from the back rows</persName>
          </person>
          <person xml:id="dballvo" sex="male">
             <persName>в публике послышался крик</persName>
+           <persName xml:lang="en">A shout from the crowd</persName>
          </person>
          <person xml:id="dhallvo" sex="male">
             <persName>голос в конце залы</persName>
+           <persName xml:lang="en">A voice from the back of the hall</persName>
          </person>
          <person xml:id="dlouvo" sex="male">
             <persName>громко подхватил другой голос</persName>
+           <persName xml:lang="en">A loud voice</persName>
          </person>
          <person xml:id="dbufflo" sex="male">
             <persName>один буфетник</persName>
          </person>
          <person xml:id="dcorvo" sex="male">
             <persName>голос откуда-то из угла</persName>
+           <persName xml:lang="en">A voice from the corner</persName>
          </person>
          <person xml:id="docorvo" sex="male">
             <persName>кто-то из другого конца</persName>
+           <persName xml:lang="en">A voice from the other end</persName>
          </person>
          <person xml:id="dshyvo" sex="male">
             <persName>скромный голос</persName>
+           <persName xml:lang="en">A quiet voice</persName>
          </person>
          <personGrp xml:id="dmzhki">
             <persName>мужики</persName>
+           <persName xml:lang="en">Peasants</persName>
          </personGrp>
          <person xml:id="dmshchn" sex="female">
             <persName>мещанин в избе</persName>
