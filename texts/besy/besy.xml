@@ -1980,7 +1980,7 @@
             <p>— <said aloud="true" direct="true" who="#nvs" toWhom="#ank">Чей это давеча ребенок? </said></p>
             <p>— <said aloud="true" direct="true" who="#ank" toWhom="#nvs">Старухина свекровь приехала; нет, сноха... всё равно. Три дня. Лежит больная, с ребенком; по ночам кричит очень, живот. Мать спит, а старуха приносит; я мячом. Мяч из <placeName ref="#hamb">Гамбурга</placeName>. Я в <placeName ref="#hamb">Гамбурге</placeName> купил, чтобы бросать и ловить: укрепляет спину. Девочка. </said></p>
             <p>— <said aloud="true" direct="true" who="#nvs" toWhom="#ank">Вы любите детей?</said></p>
-            <p>— <said aloud="true" direct="true" who="#ank" toWhom="#true">Люблю</said>, — отозвался <persName ref="#ank"><surname>Кириллов</surname></persName> довольно, впрочем, равнодушно.</p>
+            <p>— <said aloud="true" direct="true" who="#ank" toWhom="#nvs">Люблю</said>, — отозвался <persName ref="#ank"><surname>Кириллов</surname></persName> довольно, впрочем, равнодушно.</p>
             <p>— <said aloud="true" direct="true" who="#nvs" toWhom="#ank">Стало быть, и жизнь любите? </said></p>
             <p>— <said aloud="true" direct="true" who="#ank" toWhom="#nvs">Да, люблю и жизнь, а что? </said></p>
             <p>— <said aloud="true" direct="true" who="#nvs" toWhom="#ank">Если решились застрелиться. </said></p>
@@ -6297,6 +6297,10 @@
             <persName>Лакей</persName>
            <persName xml:lang="en">A lackey</persName>
          </person>
+        <person xml:id="ddgeneral">
+          <persName>Отставной генерал</persName>
+          <persName xml:lang="en">A retired general</persName>
+        </person>
       </listPerson>
       <listPerson type="fictionalnonDostoevsky">
          <person xml:id="gull" sex="male">
@@ -6850,10 +6854,11 @@
             <placeName>Александровский парк</placeName>
          </place>
       </listPlace>
-      <list type="pets">
-         <item xml:id="zmrk">
-            <name>Земирка</name>
-         </item>
-      </list>
+      <listPerson type="animals">
+         <person xml:id="zmrk">
+            <persName>Земирка</persName>
+           <persName xml:lang="en">Zemirka</persName>
+         </person>
+      </listPerson>
    </standOff>
 </TEI>
