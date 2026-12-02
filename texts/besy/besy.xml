@@ -3557,9 +3557,9 @@
             <p>Заволновались в различном смысле, очень заволновались. Хромой налетел на <persName ref="#psv"><surname>Верховенского</surname></persName>.</p>
             <p>— <said aloud="true" direct="true" who="#khrch" toWhom="#psv">Позвольте вам, однако, заметить, что ответы на подобные вопросы обусловливаются. Если мы и дали решение, то заметьте, что все-таки вопрос, заданный таким странным образом...</said></p>
             <p>— <said aloud="true" direct="true" who="#psv" toWhom="#khrch">Каким странным образом? </said></p>
-            <p>— <said aloud="true" direct="true" who="khrch" toWhom="#psv">Таким, что подобные вопросы не так задаются.</said></p>
+            <p>— <said aloud="true" direct="true" who="#khrch" toWhom="#psv">Таким, что подобные вопросы не так задаются.</said></p>
             <p>— <said aloud="true" direct="true" who="#psv" toWhom="#khrch">Научите, пожалуйста. А знаете, я так ведь и уверен был, что вы первый обидитесь. </said></p>
-            <p>— <said aloud="true" direct="true" who="khrch" toWhom="#psv">Вы из нас вытянули ответ на готовность к немедленному действию, а какие, однако же, права вы имели так поступать? Какие полномочия, чтобы задавать такие вопросы?</said></p>
+            <p>— <said aloud="true" direct="true" who="#khrch" toWhom="#psv">Вы из нас вытянули ответ на готовность к немедленному действию, а какие, однако же, права вы имели так поступать? Какие полномочия, чтобы задавать такие вопросы?</said></p>
             <p>— <said aloud="true" direct="true" who="#psv" toWhom="#khrch">Так вы об этом раньше бы догадались спросить! Зачем же вы отвечали? Согласились, да и спохватились. </said></p>
             <p>— <said aloud="true" direct="true" who="#khrch" toWhom="#psv">А по-моему, легкомысленная откровенность вашего главного вопроса дает мне мысль, что вы вовсе не имеете ни полномочий, ни прав, а лишь от себя любопытствовали.</said></p>
             <p>— <said aloud="true" direct="true" who="#psv" toWhom="#khrch">Да вы про что, про что?</said> — вскричал <persName ref="#psv"><surname>Верховенский</surname></persName>, как бы начиная очень тревожиться.</p>
@@ -5822,7 +5822,7 @@
             <persName>Настасья</persName>
            <persName xml:lang="en">Nastas'ia</persName>
          </person>
-         <person xml:id="vanka">
+         <person xml:id="vanka" sex="male">
             <persName>Ванька</persName>
            <persName xml:lang="en">Van'ka</persName>
          </person>
@@ -6000,7 +6000,7 @@
          <personGrp xml:id="imthem">
             <persName xml:lang="en">Imagined “them”</persName>
          </personGrp>
-         <person xml:id="ikmon">
+         <person xml:id="ikmon" sex="male">
             <persName>монах(у блюда)(</persName>
            <persName xml:lang="en">Monk at the icon</persName>
          </person>
@@ -6008,18 +6008,18 @@
             <persName>чей-то голос сзади у самых дверей</persName>
            <persName xml:lang="en">Someone's voice</persName>
          </person>
-         <person xml:id="dgeneral">
+         <person xml:id="dgeneral" sex="male">
             <persName>важный старый генерал (который «отворил дверь общественному нетерпению» и рассказал о дуэли Гаганова/Ставрогина)</persName>
            <persName xml:lang="en">Old general</persName>
          </person>
          <person xml:id="melkgosp">
             <persName>один из мелкотравчатых господ</persName>
          </person>
-         <person xml:id="vdovastatsov">
+         <person xml:id="vdovastatsov" sex="female">
             <persName>вдова статского советника</persName>
            <persName xml:lang="en">widow of civil servant</persName>
          </person>
-         <person xml:id="dudama">
+         <person xml:id="dudama" sex="female">
             <persName>убогая дама</persName>
            <persName xml:lang="en">Impoverished woman</persName>
          </person>
@@ -6034,14 +6034,14 @@
             <persName>Доктор (на балу)</persName>
            <persName xml:lang="en">Doctor at the ball</persName>
          </person>
-         <person xml:id="mtgofficer">
+         <person xml:id="mtgofficer" sex="male">
             <persName>служавший офицер</persName>
            <persName xml:lang="en">An officer at the "meeting"</persName>
          </person>
         <person xml:id="unspecmtgspk">
           <persName xml:lang="en">An unspecified speaker at the "meeting"</persName>
         </person>
-         <person xml:id="fiv">
+         <person xml:id="fiv" sex="male">
             <persName>Флибустеров</persName>
            <persName xml:lang="en">Filibusterov</persName>
          </person>
@@ -6100,7 +6100,7 @@
             <persName>Севостьянов</persName>
            <persName xml:lang="en">Sevost'ianov</persName>
          </person>
-         <person xml:id="semyak">
+         <person xml:id="semyak" sex="male">
             <persName>Семен Яковлевич</persName>
            <persName xml:lang="en">Semën Iakovlevich</persName>
          </person>
@@ -6296,11 +6296,11 @@
             <persName>Петр Михайлович</persName>
            <persName xml:lang="en">Pëtr Mikhailovich</persName>
          </person>
-         <person xml:id="lakei">
+         <person xml:id="lakei" sex="male">
             <persName>Лакей</persName>
            <persName xml:lang="en">A lackey</persName>
          </person>
-        <person xml:id="ddgeneral">
+        <person xml:id="ddgeneral" sex="male">
           <persName>Отставной генерал</persName>
           <persName xml:lang="en">A retired general</persName>
         </person>
@@ -6873,7 +6873,7 @@
          </place>
       </listPlace>
       <listPerson type="animals">
-         <person xml:id="zmrk">
+         <person xml:id="zmrk" sex="female">
             <persName>Земирка</persName>
            <persName xml:lang="en">Zemirka</persName>
          </person>
