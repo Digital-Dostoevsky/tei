@@ -351,12 +351,14 @@
       <listPerson type="fictional">
          <person xml:id="nvs" sex="male">
             <persName>Николай Всеволодович Ставрогин</persName>
+            <persName xml:lang="en">Stavrogin</persName>
          </person>
          <person xml:id="aleg" sex="male">
             <persName>Алексей Егорович</persName>
          </person>
          <person xml:id="tikh" sex="male">
             <persName>Отец Тихон</persName>
+            <persName xml:lang="en">Father Tikhon</persName>
          </person>
          <person xml:id="ipsh" sex="male">
             <persName>Иван Павлович Шатов</persName>
@@ -375,9 +377,11 @@
          </person>
          <person xml:id="stm" sex="female">
             <persName>Степанида Михайловна</persName>
+            <persName xml:lang="en">Stepanida Mikhailovna</persName>
          </person>
          <person xml:id="chi" sex="male">
             <persName>безимянный чиновник</persName>
+            <persName xml:lang="en">Unnamed clerk</persName>
          </person>
          <person xml:id="ank" sex="male">
             <persName>Алексей Нилыч Кириллов</persName>
