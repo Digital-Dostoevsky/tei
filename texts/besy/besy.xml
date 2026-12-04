@@ -68,6 +68,7 @@
          <creation/>
       </profileDesc>
       <revisionDesc>
+         <change when="2026-12-04" who="#KB">[markup]: fixed some errata in xml ID offset</change>
          <change when="2026-07-06" who="#BB #JT">Updating encoding using <ptr target="../../utilities/fixes-2026.xsl"/>.</change>
          <change when="2026-04-08" who="#KB">[markup]: changed all milestone tags to shift tags</change>
          <change when="2026-03-26" who="#KH">[markup]: added milestone tags to Pt 2, Chpt 1</change>
