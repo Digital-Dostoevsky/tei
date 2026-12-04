@@ -5964,7 +5964,7 @@
          </person>
          <person xml:id="predv" sex="female">
             <persName>предводительша (дворянства)</persName>
-           <persName xml:lang="en">Marshal of the nobility</persName>
+           <persName xml:lang="en">Leading governess</persName>
          </person>
          <personGrp xml:id="dempublic3" sex="female">
             <persName>восторженные дамы</persName>
@@ -6022,7 +6022,7 @@
          </person>
          <person xml:id="dudama" sex="female">
             <persName>убогая дама</persName>
-           <persName xml:lang="en">Impoverished woman</persName>
+           <persName xml:lang="en">Impoverished widow</persName>
          </person>
          <person xml:id="tikh">
             <persName>Отец Тихон</persName>
