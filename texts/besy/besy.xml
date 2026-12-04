@@ -6146,7 +6146,8 @@
          </person>
          <person xml:id="dkngnsh" sex="female">
             <persName>книгоноша</persName>
-           <persName xml:lang="en">A bibleseller</persName>
+            <persName>Софья Матвеевна</persName>
+           <persName xml:lang="en">Sof'ia Matveevna</persName>
          </person>
          <person xml:id="ansiv" sex="female">
             <persName>Анисим Иванович</persName>
@@ -6265,8 +6266,8 @@
             <persName>старица</persName>
          </person>
          <person xml:id="agsh" sex="female">
-            <persName>Агаша, горничная Варвары Тимофеевны</persName>
-           <persName xml:lang="en">Agasha, maid Varvara Timofeevna</persName>
+            <persName>Агаша, горничная Варвары Петровна</persName>
+           <persName xml:lang="en">Agasha, maid Varvara Petrovna</persName>
          </person>
          <person xml:id="dmonakh" sex="male">
             <persName>толстый монах с чаем у Семена Яковлевича</persName>
